@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === Our Products Section === */
+.hb-products {
+  padding: 60px 5%;
+  text-align: center;
+  background-color: rgba(87, 108, 122, 0.416); 
+}
+
+.hb-products h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* === Grid Layout === */
+.hb-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)); 
+  gap: 30px; 
+  justify-content: center;
+  align-items: stretch;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* === Product Cards === */
+.hb-product-card {
+  background-color: #fff;
+  border-radius: 0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hb-product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.hb-product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.hb-product-card h3 {
+  font-size: 1.3rem;
+  margin: 15px 0;
+  color: #1a66c3; 
+  font-weight: 600;
+}
+
+/* === Explore Button === */
+.hb-cta-btn {
+  display: inline-block;
+  background-color: #204448;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 15px auto 25px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  width: 60%;
+}
+
+.hb-cta-btn:hover {
+  background-color: #2f556a;
+  transform: translateY(-3px);
+}
+
+/* === Responsive Design === */
+
+/* Tablets */
+@media screen and (max-width: 992px) {
+  .hb-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+  .hb-product-card img {
+    height: 180px;
+  }
+  .hb-products h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 576px) {
+  .hb-product-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .hb-product-card img {
+    height: 150px;
+  }
+  .hb-products h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+  }
+  .hb-cta-btn {
+    width: 80%;
+    padding: 10px 0;
+    font-size: 0.9rem;
+  }
+}

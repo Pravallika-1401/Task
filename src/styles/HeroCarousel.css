@@ -1,0 +1,146 @@
+/* ================= Hero Carousel ================= */
+.hb-hero {
+  position: relative;
+  width: 100%;
+  height: 500px; 
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+.hb-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.hb-slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* Dark overlay */
+.hb-slide-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 2;
+}
+
+/* Text content styling */
+.hb-slide-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  z-index: 3;
+  max-width: 800px;
+}
+
+.hb-slide-content h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.hb-slide-content p {
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 25px;
+  color: #f1f1f1;
+}
+
+/* ===================== Explore Button ===================== */
+.hb-explore-btn {
+  display: inline-block;
+  padding: 12px 35px;
+  background-color: #ffd500 !important; 
+  color: #000 !important;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.hb-explore-btn:hover {
+  background-color: #fff !important;
+  color: #3eae5e !important;
+  border-color: #ffd500;
+}
+
+/* Arrows */
+.hb-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.8rem;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.3);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 4;
+  transition: background 0.3s ease;
+}
+
+.hb-arrow:hover {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hb-arrow-left {
+  left: 15px;
+}
+
+.hb-arrow-right {
+  right: 15px;
+}
+
+/* Responsive */
+@media screen and (max-width: 992px) {
+  .hb-hero {
+    height: 360px;
+  }
+  .hb-slide-content h1 {
+    font-size: 1.8rem;
+  }
+  .hb-explore-btn {
+    padding: 10px 28px;
+    font-size: 0.9rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .hb-hero {
+    height: 320px;
+  }
+  .hb-slide-content h1 {
+    font-size: 1.4rem;
+  }
+  .hb-slide-content p {
+    font-size: 0.9rem;
+  }
+  .hb-explore-btn {
+    padding: 9px 22px;
+    font-size: 0.8rem;
+  }
+  .hb-arrow {
+    font-size: 1.3rem;
+    padding: 6px 9px;
+  }
+}

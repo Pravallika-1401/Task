@@ -1,0 +1,164 @@
+/* ================
+   CONTACT PAGE
+   ================ */
+
+.contact-page {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+/* ---------- HERO SECTION ---------- */
+.contact-hero {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  background-image: url("../assets/contact-us-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-hero .overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-hero h1 {
+  color: #ffeb00;
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+/* ---------- CONTACT CARDS ---------- */
+.contact-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.contact-card {
+  flex: 1 1 300px;
+  max-width: 360px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 35px 25px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.contact-icon {
+  color: #009e48;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.contact-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.contact-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* ---------- QUOTATION SECTION ---------- */
+.quotation-section {
+  background-color: #f8f9fa;
+  padding: 70px 30px;
+  text-align: center;
+}
+
+.quotation-section h2 {
+  font-size: 2rem;
+  color: #009e48;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.quotation-form {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.form-group {
+  flex: 1 1 calc(50% - 20px);
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group.full {
+  flex: 1 1 100%;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 0.95rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #009e48;
+}
+
+.submit-btn {
+  background-color: #009e48;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #007c38;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .contact-hero h1 {
+    font-size: 2rem;
+  }
+
+  .contact-card {
+    max-width: 100%;
+  }
+
+  .quotation-form {
+    flex-direction: column;
+  }
+}

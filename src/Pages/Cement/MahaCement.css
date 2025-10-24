@@ -1,0 +1,226 @@
+.maha-header {
+  background-color: #4a4747;
+  color: white;
+  text-align: center;
+  padding: 50px 0;
+  height: 220px;
+}
+
+.maha-header h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.maha-header .breadcrumb {
+  margin-top: 10px;
+  color: #ccc;
+  font-size: 1rem;
+}
+
+/* Layout */
+.maha-main-container {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+/* Sidebar */
+.maha-sidebar {
+  width: 250px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  order: 2;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.maha-sidebar h3 {
+  color: #1e1c92;
+  margin-bottom: 10px;
+}
+
+.maha-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.maha-sidebar ul li {
+  margin-bottom: 8px;
+}
+
+.maha-sidebar ul li a {
+  text-decoration: none;
+  color: #000;
+  transition: 0.3s;
+}
+
+.maha-sidebar ul li a:hover,
+.maha-sidebar ul li a.active-link {
+  color: #1e1c92;
+  font-weight: 600;
+}
+
+/* Content */
+.maha-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.maha-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.hero-image {
+  flex: 0 0 45%;
+  background: #f9f9f9;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+.hero-text {
+  flex: 1;
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.7;
+}
+
+/* Cement Types */
+.cement-types {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(300px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.cement-type-box {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  padding: 20px;
+  transition: 0.3s;
+  max-width: fit-content;
+}
+
+.cement-type-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.cement-type-box img {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+.cement-type-box h3 {
+  color: #1e1c92;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+/* Tabs */
+.sections-tabs-container {
+  margin-top: 30px;
+  border-bottom: 1px solid #ddd;
+}
+
+.sections-tabs {
+  display: flex;
+  justify-content: space-around;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tab {
+  padding: 10px 0;
+  transition: color 0.3s;
+}
+
+.tab.active {
+  color: #0066cc;
+}
+
+.sections-content p {
+  color: #444;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Quote Form */
+.request-quote {
+  margin-top: 40px;
+}
+
+.quote-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.quote-form input,
+.quote-form textarea,
+.quote-form select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #28a745;
+  width: 100%;
+}
+
+.quote-form button {
+  padding: 12px;
+  border: none;
+  background-color: #28a745;
+  color: #fff;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.quote-form button:hover {
+  background-color: #1e7e34;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .maha-main-container {
+    flex-direction: column;
+  }
+
+  .maha-sidebar {
+    width: 100%;
+  }
+
+  .maha-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cement-types {
+    grid-template-columns: 1fr;
+  }
+}

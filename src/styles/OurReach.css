@@ -1,0 +1,141 @@
+/* ===== Our Reach Section ===== */
+.our-reach {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #ffffff; 
+}
+
+.our-reach h2 {
+  color: #101312; 
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  font-weight: bold;
+}
+
+
+.reach-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 20px; 
+  flex-wrap: wrap;
+}
+
+.reach-box {
+  background-color: #ffffff;
+  border: 2px solid #007f3e;
+  border-radius: 12px;
+  padding: 10px 10px;
+  flex: 1;
+  min-width: 300px;
+  max-width: 330px; 
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+  max-height: 250px;
+}
+
+.reach-box:hover {
+  transform: translateY(-5px);
+}
+
+.reach-icon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+  object-fit: contain;
+}
+
+.reach-box h3 {
+  color: #040404;
+  font-size: 3.5rem;
+  margin-bottom: 12px;
+}
+
+.reach-box p {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* ===== Request a Free Quotation ===== */
+.request-quote {
+  background-color: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.request-quote h2 {
+  color: #0a0a0a;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.quote-form {
+  max-width: 650px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-row input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #007f3e;
+  border-radius: 5px;
+  font-size: 0.95rem;
+}
+
+/* Dropdown and textarea */
+select, textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #007f3e;
+  border-radius: 5px;
+  font-size: 0.95rem;
+}
+
+/* Submit Button */
+button {
+  background: linear-gradient(135deg, #007f3e, #a0a0a0);
+  color: white;
+  padding: 20px 50px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  margin: 0 auto; 
+  display: block;
+  transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #005f2e, #888888);
+  transform: scale(1.05);
+}
+
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .reach-boxes {
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .reach-boxes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+}

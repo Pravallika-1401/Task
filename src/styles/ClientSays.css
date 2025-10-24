@@ -1,0 +1,121 @@
+/* ==================== Client Section ==================== */
+.client-section {
+  position: relative;
+  background-image: url("../assets/client-bg.jpg"); 
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 0;           
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 150px;     
+}
+
+.client-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px 50px;     
+  border-radius: 10px;
+  position: relative;
+  margin: 20px;          
+  width: 90%;             
+  max-width: 1000px;     
+}
+/* ==================== Header ==================== */
+.client-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ==================== Quote & Arrows ==================== */
+.client-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.client-quote {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 800px;        
+  margin: 0 100px;       
+  font-style: italic;
+}
+
+.client-author {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ddd;
+  margin-top: 15px;
+}
+
+/* ==================== Navigation Arrows ==================== */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 35px;              
+  height: 35px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.arrow:hover {
+  background-color: rgba(231, 229, 223, 0.8); 
+  color: #000;
+}
+
+.arrow-left {
+  left: -25px;  
+}
+
+.arrow-right {
+  right: -25px; 
+}
+
+
+.client-dots {
+  margin-top: 20px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  margin: 0 6px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dot.active {
+  background-color: #f3f0e9;
+}
+
+/* ==================== Fade Effect ==================== */
+.fade {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0.2;
+  }
+  to {
+    opacity: 1;
+  }
+}
